@@ -1,0 +1,8 @@
+@import "tailwindcss";
+body {
+  background: #000;
+  overflow-x: hidden;
+}
+img {
+  max-width: 100%;
+}
